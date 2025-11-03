@@ -46,7 +46,8 @@ const App = () => {
     return (
         <>
             {weatherForecasts.map((entry, index) =>
-            <WeatherForecast key={index} imageSource={entry.img} time={entry.time} conditions={entry.conditions} day={entry.day} imageAlt={entry.imgAlt}></WeatherForecast>)}
+                <WeatherForecast key={index} imageSource={entry.img} time={entry.time} conditions={entry.conditions}
+                                 day={entry.day} imageAlt={entry.imgAlt}></WeatherForecast>)}
         </>
     );
 }

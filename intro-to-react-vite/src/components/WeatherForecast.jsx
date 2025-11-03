@@ -1,4 +1,3 @@
-
 import WeatherIcon from "./WeatherIcon.jsx";
 import WeatherData from "./WeatherData.jsx";
 import './WeatherForecast.css';
